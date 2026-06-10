@@ -35,7 +35,7 @@ const heroImageY = useTransform(
   return (
     <SmoothScroll>
 
-      <CustomCursor />
+      {window.innerWidth > 768 && <CustomCursor />}
 
       <ScrollProgress />
 
