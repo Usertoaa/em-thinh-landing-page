@@ -1,0 +1,27 @@
+:root {
+
+  /* COLORS */
+
+  --color-background: #0B0F0E;
+  --color-surface: #111715;
+  --color-text: #F5F5F5;
+  --color-muted: #A1A1AA;
+
+  --color-primary: #1F3B2F;
+  --color-accent: #D6B98C;
+
+  /* SPACING */
+
+  --container-width: 1280px;
+
+  /* BORDER */
+
+  --radius-large: 32px;
+  --radius-medium: 20px;
+
+  /* SHADOW */
+
+  --shadow-soft:
+    0 10px 30px rgba(0,0,0,0.25);
+
+}
